@@ -1,0 +1,127 @@
+@{
+    ViewData["Title"] = "Fees & Pricing";
+    ViewData["ActivePage"] = "Fees";
+}
+
+<section class="page-hero">
+    <div class="wrap">
+        <span class="t-overline">Transparent pricing</span>
+        <h1>Simple, honest fees</h1>
+        <p>No hidden charges. No subscriptions. No surprises. We are upfront about every shilling we earn from your collection.</p>
+    </div>
+</section>
+
+<!-- ── FEE CARDS ─────────────────────────────── -->
+<section class="section section-chalk">
+    <div class="wrap">
+        <div class="section-header" data-reveal>
+            <span class="t-overline">What we charge</span>
+            <h2>The complete fee breakdown</h2>
+            <p>Obumu charges a flat platform fee on each contribution received. Payment processing fees are charged by our payment partners separately.</p>
+        </div>
+        <div class="fee-cards" data-reveal>
+            <div class="fee-card">
+                <span class="fee-type">Platform fee</span>
+                <div class="fee-big">3%</div>
+                <div class="fee-desc">of each contribution received</div>
+                <ul class="fee-items">
+                    <li><span class="fe-dot"></span>Applied to every successful payment</li>
+                    <li><span class="fe-dot"></span>Funds platform operations, security, and support</li>
+                    <li><span class="fe-dot"></span>Deducted automatically at the point of withdrawal</li>
+                    <li><span class="fe-dot"></span>No subscription or up-front sign-up charge</li>
+                </ul>
+            </div>
+            <div class="fee-card is-primary">
+                <span class="fee-card-badge">What you keep</span>
+                <span class="fee-type">Your share</span>
+                <div class="fee-big">~95%</div>
+                <div class="fee-desc">of every contribution</div>
+                <ul class="fee-items">
+                    <li><span class="fe-dot"></span>Platform fee: 3%</li>
+                    <li><span class="fe-dot"></span>Payment processing: 1.5–2%</li>
+                    <li><span class="fe-dot"></span>Approximately 95% of every shilling reaches you</li>
+                    <li><span class="fe-dot"></span>Withdraw at any time — no minimum balance</li>
+                </ul>
+            </div>
+            <div class="fee-card">
+                <span class="fee-type">Payment processing</span>
+                <div class="fee-big">~2%</div>
+                <div class="fee-desc">charged by payment provider</div>
+                <ul class="fee-items">
+                    <li><span class="fe-dot"></span>Mobile Money: 1.5% per transaction</li>
+                    <li><span class="fe-dot"></span>Card payments: 2.0% per transaction</li>
+                    <li><span class="fe-dot"></span>Bank transfer: flat UGX 3,000 per transaction</li>
+                    <li><span class="fe-dot"></span>Charged by the payment provider, not Obumu</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Example calculation -->
+        <div style="background:var(--linen);border-radius:var(--r-xl);padding:48px;margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;" data-reveal>
+            <div>
+                <span class="t-overline" style="display:block;margin-bottom:16px;">Example calculation</span>
+                <h2 style="font-family:var(--ff-display);font-weight:800;font-size:1.6rem;color:var(--ink);letter-spacing:-.02em;margin-bottom:16px;line-height:1.2;">If your community raises UGX 1,000,000</h2>
+                <p style="color:var(--stone);font-size:.95rem;line-height:1.75;">Here is exactly how much you receive after all fees are deducted. No estimates — this is what lands in your Mobile Money wallet.</p>
+            </div>
+            <div>
+                <div style="display:flex;flex-direction:column;gap:12px;font-family:var(--ff-mono);font-size:.88rem;">
+                    <div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--ash);">
+                        <span style="color:var(--stone);">Total raised by community</span>
+                        <span style="color:var(--ink);font-weight:500;">UGX 1,000,000</span>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--ash);">
+                        <span style="color:var(--stone);">Obumu platform fee (3%)</span>
+                        <span style="color:var(--danger);">− UGX 30,000</span>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--ash);">
+                        <span style="color:var(--stone);">Payment processing (~1.75%)</span>
+                        <span style="color:var(--danger);">− UGX 17,500</span>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;padding:18px 0;background:var(--forest);margin:4px -16px 0;padding:18px 16px;border-radius:var(--r-md);">
+                        <span style="color:rgba(255,255,255,.7);">You receive</span>
+                        <span style="color:var(--amber);font-size:1.1rem;font-weight:500;">UGX 952,500</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── COMPARISON TABLE ───────────────────────── -->
+<section class="section section-linen">
+    <div class="wrap">
+        <div class="section-header" data-reveal>
+            <span class="t-overline">How we compare</span>
+            <h2>Obumu vs. the alternatives</h2>
+            <p>See how Obumu stacks up against other ways Ugandans currently raise money from their communities.</p>
+        </div>
+        <div class="comp-table" data-reveal>
+            <div class="comp-head">
+                <span>Feature</span>
+                <span>Obumu</span>
+                <span>GoFundMe</span>
+                <span>WhatsApp Group</span>
+            </div>
+            <div class="comp-row"><span>Platform fee</span><span class="comp-yes">3%</span><span>0% + tips</span><span class="comp-yes">0%</span></div>
+            <div class="comp-row"><span>Mobile Money support</span><span class="comp-yes">✓ MTN &amp; Airtel</span><span class="comp-no">✗</span><span>Manual only</span></div>
+            <div class="comp-row"><span>Keep-what-you-raise</span><span class="comp-yes">✓</span><span class="comp-yes">✓</span><span class="comp-yes">✓</span></div>
+            <div class="comp-row"><span>Live campaign dashboard</span><span class="comp-yes">✓</span><span class="comp-yes">✓</span><span class="comp-no">✗</span></div>
+            <div class="comp-row"><span>Contributor transparency</span><span class="comp-yes">✓ Full history</span><span class="comp-yes">✓</span><span class="comp-no">✗ Manual tracking</span></div>
+            <div class="comp-row"><span>Local currency (UGX)</span><span class="comp-yes">✓</span><span class="comp-no">✗</span><span class="comp-yes">✓</span></div>
+            <div class="comp-row"><span>International contributions</span><span class="comp-yes">✓ Auto-converted</span><span class="comp-yes">✓</span><span class="comp-no">✗</span></div>
+            <div class="comp-row"><span>Automatic receipts &amp; reports</span><span class="comp-yes">✓</span><span class="comp-yes">✓</span><span class="comp-no">✗</span></div>
+            <div class="comp-row"><span>Verified organiser identity</span><span class="comp-yes">✓</span><span class="comp-yes">✓</span><span class="comp-no">✗</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="wrap">
+        <h2>More of your money goes where it matters.</h2>
+        <p>Start collecting with one of the lowest fees in Uganda — and full transparency at every step.</p>
+        <div class="btn-actions">
+            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-forest btn-lg">Start a free collection</a>
+            <a asp-action="Contact" asp-controller="Home" class="btn btn-ghost btn-lg">Ask us anything</a>
+        </div>
+    </div>
+</section>

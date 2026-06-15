@@ -1,0 +1,15 @@
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.exe
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\NuGet.Config
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\NuGet.Config
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\web.config
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\appsettings.Development.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\appsettings.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\appsettings.Development.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\appsettings.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\ObumuWebsite.deps.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\ObumuWebsite.runtimeconfig.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\publish\ObumuWebsite.staticwebassets.endpoints.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.dll
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.deps.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.runtimeconfig.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.pdb

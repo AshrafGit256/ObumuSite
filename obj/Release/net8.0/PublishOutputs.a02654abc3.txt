@@ -1,0 +1,8 @@
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\ObumuWebsite.exe
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\NuGet.Config
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\appsettings.Development.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\appsettings.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\ObumuWebsite.dll
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\ObumuWebsite.deps.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\ObumuWebsite.runtimeconfig.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\publish\ObumuWebsite.pdb

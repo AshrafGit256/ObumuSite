@@ -1,0 +1,156 @@
+@{
+    ViewData["Title"] = "About Us";
+    ViewData["ActivePage"] = "About";
+}
+
+<!-- ── ABOUT HERO ─────────────────────────────── -->
+<section class="about-hero">
+    <div class="wrap about-hero-inner">
+        <div>
+            <span class="t-overline" style="color:rgba(245,166,35,.7);display:block;margin-bottom:16px;">Our story</span>
+            <h1>Building the infrastructure for community trust</h1>
+            <p>Obumu was born from a simple truth: Ugandans have always come together to support each other in times of need. Harambee. Kwegatta. The group WhatsApp collection. We built the digital infrastructure to make that ancient instinct work harder and reach further.</p>
+            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-amber" style="margin-top:32px;">Start your collection</a>
+        </div>
+        <div>
+            <div class="about-stats-panel">
+                <div class="about-stat-grid">
+                    <div class="about-stat">
+                        <div class="num" data-target="2021" data-suffix="">2021</div>
+                        <div class="lbl">FOUNDED</div>
+                    </div>
+                    <div class="about-stat">
+                        <div class="num" data-target="18400" data-suffix="+">18,400+</div>
+                        <div class="lbl">COLLECTIONS</div>
+                    </div>
+                    <div class="about-stat">
+                        <div class="num" data-target="92000" data-suffix="+">92K+</div>
+                        <div class="lbl">CONTRIBUTORS</div>
+                    </div>
+                    <div class="about-stat">
+                        <div class="num" data-target="2.1" data-suffix="B+" data-prefix="UGX " data-float="true">UGX 2.1B+</div>
+                        <div class="lbl">RAISED</div>
+                    </div>
+                </div>
+                <div class="about-divider"></div>
+                <div style="font-family:var(--ff-mono);font-size:.72rem;color:rgba(255,255,255,.3);letter-spacing:.06em;line-height:1.8;">
+                    Serving Kampala · Entebbe · Jinja · Gulu · Mbarara<br/>
+                    and communities across the East Africa region
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── MISSION & VALUES ───────────────────────── -->
+<section class="section section-chalk">
+    <div class="wrap">
+        <div class="mission-grid" data-reveal>
+            <div>
+                <span class="t-overline" style="display:block;margin-bottom:16px;">Mission &amp; values</span>
+                <h2 style="font-family:var(--ff-display);font-weight:800;font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ink);letter-spacing:-.025em;line-height:1.1;margin-bottom:20px;">Why we built Obumu</h2>
+                <p style="color:var(--stone);font-size:1rem;line-height:1.78;margin-bottom:40px;">
+                    In Uganda and across East Africa, community has always been the safety net. Clan fundraisers, church collections, neighbourhood harambees — these have kept families afloat for generations. We built Obumu to bring that spirit into the digital age, with the transparency and reach that the modern world demands.
+                </p>
+                <div class="values-stack">
+                    <div class="value-row">
+                        <div class="value-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Radical transparency</h4>
+                            <p>Every shilling is tracked. Contributors see exactly where their money goes, and organisers are accountable for every campaign update.</p>
+                        </div>
+                    </div>
+                    <div class="value-row">
+                        <div class="value-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <div>
+                            <h4>Community first</h4>
+                            <p>We are not a payment app pretending to care about people. We are a community platform — every feature is built to strengthen human connection, not replace it.</p>
+                        </div>
+                    </div>
+                    <div class="value-row">
+                        <div class="value-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        </div>
+                        <div>
+                            <h4>Mobile-first access</h4>
+                            <p>Most Ugandans access the internet through a phone. Every part of Obumu — from creating a campaign to making a contribution — is designed for mobile first.</p>
+                        </div>
+                    </div>
+                    <div class="value-row">
+                        <div class="value-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Honest pricing</h4>
+                            <p>We charge a flat 3% platform fee and nothing more. You know exactly what we earn before you start — and we earn only when you do.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="quote-panel">
+                    <div class="quote-mark">"</div>
+                    <blockquote>"The name <em>Obumu</em> means <em>unity</em> in Luganda. That is not just our name — it is the promise at the heart of everything we build."</blockquote>
+                    <cite>— The Obumu Founding Team, Kampala 2021</cite>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── TEAM ───────────────────────────────────── -->
+<section class="section section-linen">
+    <div class="wrap">
+        <div class="section-header" data-reveal>
+            <span class="t-overline">The people behind Obumu</span>
+            <h2>Built by people who believe in community</h2>
+        </div>
+        <div class="team-grid" data-reveal>
+            <div class="team-card">
+                <div class="team-card-top" style="background:linear-gradient(135deg,#1A4731,#0F2318);">
+                    <div class="team-avatar">DK</div>
+                </div>
+                <div class="team-card-body">
+                    <div class="team-name">David Kizito</div>
+                    <div class="team-role">Co-Founder &amp; CEO</div>
+                    <div class="team-bio">Former fintech engineer with 10 years of experience building payment systems across Uganda and Kenya. Passionate about financial inclusion and mobile-first design.</div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-card-top" style="background:linear-gradient(135deg,#7A520F,#F5A623);">
+                    <div class="team-avatar" style="background:var(--ink);color:var(--amber);">AN</div>
+                </div>
+                <div class="team-card-body">
+                    <div class="team-name">Aisha Nakigozi</div>
+                    <div class="team-role">Co-Founder &amp; COO</div>
+                    <div class="team-bio">Community organiser and social entrepreneur. Built grassroots fundraising programmes across 12 Ugandan districts before co-founding Obumu.</div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-card-top" style="background:linear-gradient(135deg,#245E42,#2F7A57);">
+                    <div class="team-avatar" style="background:var(--amber);color:var(--ink);">SM</div>
+                </div>
+                <div class="team-card-body">
+                    <div class="team-name">Samuel Mugisha</div>
+                    <div class="team-role">Head of Engineering</div>
+                    <div class="team-bio">Full-stack developer specialising in mobile-first applications and secure payment integrations. Previously at a leading East African bank's digital team.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="wrap">
+        <h2>Be part of the Obumu story.</h2>
+        <p>Join thousands of Ugandans who are already using Obumu to give and receive together.</p>
+        <div class="btn-actions">
+            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-forest btn-lg">Start a collection</a>
+            <a asp-action="Contact" asp-controller="Home" class="btn btn-ghost btn-lg">Get in touch</a>
+        </div>
+    </div>
+</section>
