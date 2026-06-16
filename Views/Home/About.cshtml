@@ -1,5 +1,5 @@
 @{
-    ViewData["Title"] = "About Us";
+    ViewData["Title"] = "About Obumu";
     ViewData["ActivePage"] = "About";
 }
 
@@ -8,9 +8,9 @@
     <div class="wrap about-hero-inner">
         <div>
             <span class="t-overline" style="color:rgba(245,166,35,.7);display:block;margin-bottom:16px;">Our story</span>
-            <h1>Building the infrastructure for community trust</h1>
-            <p>Obumu was born from a simple truth: Ugandans have always come together to support each other in times of need. Harambee. Kwegatta. The group WhatsApp collection. We built the digital infrastructure to make that ancient instinct work harder and reach further.</p>
-            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-amber" style="margin-top:32px;">Start your collection</a>
+            <h1>The payments infrastructure<br/>East Africa has been missing</h1>
+            <p>Obumu was built by engineers and operators who spent years watching businesses lose revenue to fragmented payment rails, manual MoMo reconciliation, and the absence of a proper collections layer across Uganda and the wider East African market.</p>
+            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-amber" style="margin-top:32px;">Start collecting</a>
         </div>
         <div>
             <div class="about-stats-panel">
@@ -29,13 +29,12 @@
                     </div>
                     <div class="about-stat">
                         <div class="num" data-target="2.1" data-suffix="B+" data-prefix="UGX " data-float="true">UGX 2.1B+</div>
-                        <div class="lbl">RAISED</div>
+                        <div class="lbl">PROCESSED</div>
                     </div>
                 </div>
                 <div class="about-divider"></div>
                 <div style="font-family:var(--ff-mono);font-size:.72rem;color:rgba(255,255,255,.3);letter-spacing:.06em;line-height:1.8;">
-                    Serving Kampala · Entebbe · Jinja · Gulu · Mbarara<br/>
-                    and communities across the East Africa region
+                    Headquartered in Kampala &nbsp;·&nbsp; Operating across Uganda, Kenya, Tanzania
                 </div>
             </div>
         </div>
@@ -50,7 +49,7 @@
                 <span class="t-overline" style="display:block;margin-bottom:16px;">Mission &amp; values</span>
                 <h2 style="font-family:var(--ff-display);font-weight:800;font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ink);letter-spacing:-.025em;line-height:1.1;margin-bottom:20px;">Why we built Obumu</h2>
                 <p style="color:var(--stone);font-size:1rem;line-height:1.78;margin-bottom:40px;">
-                    In Uganda and across East Africa, community has always been the safety net. Clan fundraisers, church collections, neighbourhood harambees — these have kept families afloat for generations. We built Obumu to bring that spirit into the digital age, with the transparency and reach that the modern world demands.
+                    East Africa has mobile money adoption among the highest in the world — yet most businesses still cannot collect programmatically, reconcile at scale, or settle earnings without manual work. Obumu closes that gap: a single payments integration for Mobile Money, card, and bank that anyone can deploy in minutes.
                 </p>
                 <div class="values-stack">
                     <div class="value-row">
@@ -58,8 +57,8 @@
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                         </div>
                         <div>
-                            <h4>Radical transparency</h4>
-                            <p>Every shilling is tracked. Contributors see exactly where their money goes, and organisers are accountable for every campaign update.</p>
+                            <h4>Reliability first</h4>
+                            <p>We engineer for uptime, not uptake. 99.9% availability target, automated retry logic, and real-time status webhooks so your finance team never has to guess.</p>
                         </div>
                     </div>
                     <div class="value-row">
@@ -67,8 +66,8 @@
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
                         </div>
                         <div>
-                            <h4>Community first</h4>
-                            <p>We are not a payment app pretending to care about people. We are a community platform — every feature is built to strengthen human connection, not replace it.</p>
+                            <h4>Merchant-grade design</h4>
+                            <p>Every UI decision is made for the person entering payout details at 2 a.m. or the finance director clearing a reconciliation at month end. Not just for developers.</p>
                         </div>
                     </div>
                     <div class="value-row">
@@ -76,8 +75,8 @@
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
                         </div>
                         <div>
-                            <h4>Mobile-first access</h4>
-                            <p>Most Ugandans access the internet through a phone. Every part of Obumu — from creating a campaign to making a contribution — is designed for mobile first.</p>
+                            <h4>Local rails, global standards</h4>
+                            <p>Direct partnerships with MTN and Airtel, plus card and bank processors. We speak the local protocols and meet global compliance expectations.</p>
                         </div>
                     </div>
                     <div class="value-row">
@@ -85,8 +84,8 @@
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
                         </div>
                         <div>
-                            <h4>Honest pricing</h4>
-                            <p>We charge a flat 3% platform fee and nothing more. You know exactly what we earn before you start — and we earn only when you do.</p>
+                            <h4>Honest pricing at scale</h4>
+                            <p>Flat 3% platform fee regardless of volume. No tiered gimmicks, no mandatory subscriptions. You earn more as you grow; we do not penalise success.</p>
                         </div>
                     </div>
                 </div>
@@ -94,8 +93,8 @@
             <div>
                 <div class="quote-panel">
                     <div class="quote-mark">"</div>
-                    <blockquote>"The name <em>Obumu</em> means <em>unity</em> in Luganda. That is not just our name — it is the promise at the heart of everything we build."</blockquote>
-                    <cite>— The Obumu Founding Team, Kampala 2021</cite>
+                    <blockquote>East Africa processes billions on mobile money. The platform that connects those rails transparently, instantly, and at fair cost will move the region's economy forward.</blockquote>
+                    <cite>— David Kizito, Co-Founder &amp; CEO</cite>
                 </div>
             </div>
         </div>
@@ -107,7 +106,7 @@
     <div class="wrap">
         <div class="section-header" data-reveal>
             <span class="t-overline">The people behind Obumu</span>
-            <h2>Built by people who believe in community</h2>
+            <h2>Engineers, operators, and payments natives</h2>
         </div>
         <div class="team-grid" data-reveal>
             <div class="team-card">
@@ -117,7 +116,7 @@
                 <div class="team-card-body">
                     <div class="team-name">David Kizito</div>
                     <div class="team-role">Co-Founder &amp; CEO</div>
-                    <div class="team-bio">Former fintech engineer with 10 years of experience building payment systems across Uganda and Kenya. Passionate about financial inclusion and mobile-first design.</div>
+                    <div class="team-bio">Former fintech engineer with 10 years building payment systems across Uganda and Kenya. Led mobile money integrations at a top-tier East African banking gateway before founding Obumu.</div>
                 </div>
             </div>
             <div class="team-card">
@@ -127,7 +126,7 @@
                 <div class="team-card-body">
                     <div class="team-name">Aisha Nakigozi</div>
                     <div class="team-role">Co-Founder &amp; COO</div>
-                    <div class="team-bio">Community organiser and social entrepreneur. Built grassroots fundraising programmes across 12 Ugandan districts before co-founding Obumu.</div>
+                    <div class="team-bio">Payments operator with 8 years in mobile money acquisitions and agent-network management. Previously ran regional ops for a pan-African payments processor.</div>
                 </div>
             </div>
             <div class="team-card">
@@ -137,7 +136,7 @@
                 <div class="team-card-body">
                     <div class="team-name">Samuel Mugisha</div>
                     <div class="team-role">Head of Engineering</div>
-                    <div class="team-bio">Full-stack developer specialising in mobile-first applications and secure payment integrations. Previously at a leading East African bank's digital team.</div>
+                    <div class="team-bio">Full-stack engineer specialising in high-throughput payment gateways, webhook reliability, and PCI-aligned architecture. Previously on the digital team of a leading East African commercial bank.</div>
                 </div>
             </div>
         </div>
@@ -146,11 +145,11 @@
 
 <section class="cta-band">
     <div class="wrap">
-        <h2>Be part of the Obumu story.</h2>
-        <p>Join thousands of Ugandans who are already using Obumu to give and receive together.</p>
+        <h2>The infrastructure is live.</h2>
+        <p>Join businesses, creators, and community operators already running collections through Obumu's payments layer.</p>
         <div class="btn-actions">
-            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-forest btn-lg">Start a collection</a>
-            <a asp-action="Contact" asp-controller="Home" class="btn btn-ghost btn-lg">Get in touch</a>
+            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-forest btn-lg">Start collecting</a>
+            <a asp-action="Contact" asp-controller="Home" class="btn btn-ghost btn-lg">Talk to sales</a>
         </div>
     </div>
 </section>

@@ -9,9 +9,7 @@
     <meta name="description"
           content="@(ViewData["Description"] ?? "Obumu — Uganda's trusted community collection platform. Start raising funds for any cause, quickly and transparently.")" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
-    rel="stylesheet" />
+    <link rel="icon" type="image/png" href="~/assets/images/obumu_fav.png" />
     <link rel="stylesheet" href="~/css/obumu.css" asp-append-version="true" />
 </head>
 
@@ -78,9 +76,8 @@
                 <footer class="site-footer">
                     <div class="footer-wrap">
                         <div class="footer-brand">
-                            <img src="~/assets/images/obumu_logo.png" alt="Obumu" class="footer-logo-img" />
-                            <p>Uganda's trusted platform for community fundraising. Keep-what-you-raise. Mobile Money first. Built
-                                for the way Africans give.</p>
+                            <img src="~/assets/images/Obumu-Logo.png" alt="Obumu" class="footer-logo-img" />
+                    <p>Uganda's payments and collections platform for businesses, creators, and communities. Mobile Money, card, and bank transfers. Settlement in 24 hours.</p>
                                 <div class="footer-social">
                                     <a href="#" aria-label="Facebook" class="social-link">
                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -106,9 +103,9 @@
                                 <h5>Platform</h5>
                                 <ul>
                                     <li><a asp-action="HowItWorks" asp-controller="Home">How It Works</a></li>
-                                    <li><a asp-action="StartCollection" asp-controller="Home">Start a Collection</a></li>
+                                    <li><a asp-action="StartCollection" asp-controller="Home">Start Collecting</a></li>
                                     <li><a asp-action="Fees" asp-controller="Home">Fees &amp; Pricing</a></li>
-                                    <li><a href="http://209.209.42.109:5000/Obumu/" target="_blank">Open the App</a></li>
+                                    <li><a asp-action="Contact" asp-controller="Home">Merchant Support</a></li>
                                 </ul>
                             </div>
 
@@ -117,18 +114,18 @@
                                 <ul>
                                     <li><a asp-action="About" asp-controller="Home">About Obumu</a></li>
                                     <li><a asp-action="Contact" asp-controller="Home">Contact Us</a></li>
-                                    <li><a href="#">Blog</a></li>
+                                    <li><a href="#">Developers</a></li>
                                     <li><a href="#">Careers</a></li>
                                 </ul>
                             </div>
 
                             <div class="footer-col">
-                                <h5>Support</h5>
+                                <h5>Legal</h5>
                                 <ul>
-                                    <li><a href="#">Help Centre</a></li>
-                                    <li><a href="#">Safety &amp; Trust</a></li>
                                     <li><a href="#">Privacy Policy</a></li>
-                                    <li><a href="#">Terms of Use</a></li>
+                                    <li><a href="#">Terms of Service</a></li>
+                                    <li><a href="#">Acceptable Use</a></li>
+                                    <li><a href="#">Security</a></li>
                                 </ul>
                             </div>
                         </div>

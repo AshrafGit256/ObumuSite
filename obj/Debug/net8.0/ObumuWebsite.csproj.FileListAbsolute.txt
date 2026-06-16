@@ -31,3 +31,11 @@ C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\obj\Debug\net8.0\refint\ObumuWeb
 C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\obj\Debug\net8.0\ObumuWebsite.pdb
 C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\obj\Debug\net8.0\ObumuWebsite.genruntimeconfig.cache
 C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\obj\Debug\net8.0\ref\ObumuWebsite.dll
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\NuGet.Config
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\web.config
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\appsettings.Development.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\appsettings.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\ObumuWebsite.deps.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\ObumuWebsite.runtimeconfig.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Debug\net8.0\publish\ObumuWebsite.staticwebassets.endpoints.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\obj\Debug\net8.0\ObumuWebsite.sourcelink.json

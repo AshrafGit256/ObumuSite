@@ -38,3 +38,4 @@ C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\appse
 C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.deps.json
 C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.runtimeconfig.json
 C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\bin\Release\net8.0\publish\ObumuWebsite.staticwebassets.endpoints.json
+C:\Users\hp\Downloads\ObumuWebsite\ObumuWebsite\obj\Release\net8.0\ObumuWebsite.sourcelink.json
