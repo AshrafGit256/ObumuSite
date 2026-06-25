@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Donate";
+    ViewData["ActivePage"] = "Donate";
+    var fundraisers = new[]
+    {
+        new { Title = "Help Grace recover and return home", Name = "by Lydia Nakato", Raised = "UGX 4.4M raised", Img = "https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=80", Pct = "74%" },
+        new { Title = "Support Officer Daniel's family", Name = "by Kampala Road Team", Raised = "UGX 5.9M raised", Img = "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80", Pct = "69%" },
+        new { Title = "Emergency surgery for baby Musa", Name = "by Rose Medical Fund", Raised = "UGX 10.5M raised", Img = "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=80", Pct = "83%" },
+        new { Title = "Rebuild a mother's market stall", Name = "by Community Circle", Raised = "UGX 1.9M raised", Img = "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80", Pct = "51%" },
+        new { Title = "School fees after a family loss", Name = "by Emma Waiswa", Raised = "UGX 2.8M raised", Img = "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80", Pct = "62%" },
+        new { Title = "Help Aisha fight multiple myeloma", Name = "by Adem Benon", Raised = "UGX 9.4M raised", Img = "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=700&q=80", Pct = "88%" },
+        new { Title = "In loving memory of Paul", Name = "by Luke Kiwanuka", Raised = "UGX 6.0M raised", Img = "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=700&q=80", Pct = "79%" },
+        new { Title = "Urgent cancer treatment in Germany", Name = "by Emily Davis", Raised = "UGX 74.4M raised", Img = "https://images.unsplash.com/photo-1576765607924-2f3b84151d16?auto=format&fit=crop&w=700&q=80", Pct = "70%" }
+    };
+}
+
+<section class="search-hero">
+    <div class="wrap">
+        <label class="search-box" for="fundraiserSearch">
+            <span aria-hidden="true"></span>
+            <input id="fundraiserSearch" type="search" placeholder="Find fundraisers, charities, and people" />
+        </label>
+        <div class="pill-tabs" aria-label="Search filters">
+            <a href="#fundraisers">Fundraisers</a>
+            <a href="#charities">Charities</a>
+            <a href="#profiles">Profiles</a>
+        </div>
+    </div>
+</section>
+
+<section class="results-section" id="fundraisers">
+    <div class="wrap">
+        <h1>Fundraisers</h1>
+        <div class="results-grid">
+            @foreach (var fundraiser in fundraisers)
+            {
+                <article class="result-card">
+                    <img src="@fundraiser.Img" alt="@fundraiser.Title" />
+                    <h2>@fundraiser.Title</h2>
+                    <p>@fundraiser.Name</p>
+                    <span><i style="width:@fundraiser.Pct"></i></span>
+                    <strong>@fundraiser.Raised</strong>
+                </article>
+            }
+        </div>
+        <a asp-action="StartCollection" asp-controller="Home" class="small-more">See all fundraiser results</a>
+    </div>
+</section>
+
+<section class="results-section" id="charities">
+    <div class="wrap">
+        <h2>Charities</h2>
+        <div class="org-grid">
+            <article><strong>Uganda Cancer Society</strong><p>Kampala, Uganda</p><span>Supporting patients and families through treatment.</span></article>
+            <article><strong>Red Cross Uganda</strong><p>Kampala, Uganda</p><span>Emergency relief and community health support.</span></article>
+            <article><strong>Pasadena Humane</strong><p>Partner profile</p><span>Care, shelter, and compassion for animals.</span></article>
+            <article><strong>Khan Academy</strong><p>Education partner</p><span>Free learning resources for students everywhere.</span></article>
+        </div>
+    </div>
+</section>
+
+<section class="results-section" id="profiles">
+    <div class="wrap">
+        <h2>Profiles</h2>
+        <div class="profile-grid">
+            <article><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="Profile portrait" /><strong>Sarah K.</strong><p>11K supporters</p></article>
+            <article><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="Profile portrait" /><strong>Jimmy Arts</strong><p>213K supporters</p></article>
+            <article><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80" alt="Profile portrait" /><strong>Brian Fund</strong><p>100K supporters</p></article>
+            <article><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=80" alt="Profile portrait" /><strong>SB Giving</strong><p>176K supporters</p></article>
+        </div>
+    </div>
+</section>

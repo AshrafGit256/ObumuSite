@@ -14,6 +14,7 @@ public class HomeController : Controller
     }
 
     public IActionResult Index() => View();
+    public IActionResult Donate() => View();
     public IActionResult HowItWorks() => View();
     public IActionResult StartCollection() => View();
     public IActionResult Fees() => View();

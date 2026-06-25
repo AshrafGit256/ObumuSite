@@ -1,250 +1,154 @@
 @{
-    ViewData["Title"] = "Digital Collections & Payments for Uganda";
+    ViewData["Title"] = "Where Successful Collections Start";
     ViewData["ActivePage"] = "Home";
-    ViewData["Description"] = "Obumu — Uganda's digital payments and collections platform. Accept mobile money, card, and bank transfers. Instant settlement. Built for businesses, creators, and community campaigns.";
+    ViewData["Description"] = "Obumu helps people, businesses, churches, schools, and communities collect money online through Mobile Money, cards, and bank transfer.";
 }
 
-<!-- ── HERO ─────────────────────────────────────── -->
-<section class="hero">
-    <div class="hero-ripple" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
+<section class="gf-hero">
+    <div class="wrap center">
+        <p class="gf-badge">Uganda's collection platform</p>
+        <h1>Where generous communities start</h1>
+        <a asp-action="StartCollection" asp-controller="Home" class="btn btn-pill">Start a collection</a>
     </div>
-    <div class="wrap hero-inner">
-        <div class="hero-text">
-            <div class="hero-kicker">
-                <span class="dot"></span>
-                <span>Uganda's Digital Payments &amp; Collections Platform</span>
-            </div>
-            <h1>Collect money<br/><em>at the speed</em><br/>of mobile.</h1>
-            <p class="hero-sub">
-                Obumu is the payments infrastructure that lets anyone — businesses, creators, NGOs, and communities — accept contributions via MTN MoMo, Airtel Money, Visa, Mastercard, and bank transfer. Instant settlement. Transparent fees. Full control.
-            </p>
-            <div class="hero-actions">
-                <a asp-action="StartCollection" asp-controller="Home" class="btn btn-amber btn-lg">
-                    Start collecting
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                </a>
-                <span class="hero-divider" aria-hidden="true"></span>
-                <a asp-action="HowItWorks" asp-controller="Home" class="btn btn-ghost-white">See how it works</a>
-            </div>
-            <p class="hero-trust">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                PCI-DSS ready &nbsp;·&nbsp; Settlement in 24h &nbsp;·&nbsp; MTN &amp; Airtel Money rails
-            </p>
-            <div class="hero-stats">
-                <div class="hero-stat">
-                    <div class="num" data-target="2.1" data-suffix="B+" data-prefix="UGX " data-float="true">UGX 2.1B+</div>
-                    <div class="lbl">TOTAL PROCESSED</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="num" data-target="18400" data-suffix="+">18,400+</div>
-                    <div class="lbl">COLLECTIONS</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="num" data-target="92000" data-suffix="+">92K+</div>
-                    <div class="lbl">CONTRIBUTORS</div>
-                </div>
+    <div class="photo-arc" aria-label="People helped by Obumu collections">
+        <img class="arc-one" src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=500&q=80" alt="Friends sitting together" />
+        <img class="arc-two" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=500&q=80" alt="A community team smiling" />
+        <img class="arc-three" src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=500&q=80" alt="Students in a classroom" />
+        <img class="arc-four" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=500&q=80" alt="People celebrating outdoors" />
+        <img class="arc-five" src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=500&q=80" alt="People gathered around a table" />
+    </div>
+</section>
+
+<section class="gf-intro">
+    <div class="wrap narrow center">
+        <p class="gf-badge">No fee to start fundraising</p>
+        <h2>More than UGX 2 billion has moved through Obumu collections.</h2>
+        <p>Get started in a few minutes with a clear page, familiar payment methods, and simple tools for sharing your story with supporters.</p>
+    </div>
+</section>
+
+<section class="gf-steps">
+    <div class="wrap steps-showcase">
+        <div class="phone-panel">
+            <div class="phone-card">
+                <p>Transfers</p>
+                <strong>UGX 1,650,000</strong>
+                <span>Expected today</span>
+                <div class="mini-row">MTN MoMo <b>Paid</b></div>
+                <div class="mini-row">Airtel Money <b>Paid</b></div>
+                <div class="mini-row">Bank account <b>Ready</b></div>
             </div>
         </div>
-        <div class="hero-visual">
-            <div class="chip chip-contrib">
-                <span class="live-dot"></span>
-                <span>24 transactions in last hour</span>
-            </div>
-            <div class="hero-card">
-                <div class="hero-card-cover">
-                    <span class="hero-card-cover-label">Business &nbsp;·&nbsp; Live</span>
-                </div>
-                <div class="hero-card-body">
-                    <div class="hero-card-title">Kampala Fashion Week — Ticket Sales</div>
-                    <div class="hero-card-meta">Started by Brian Ssempala &nbsp;·&nbsp; Kampala</div>
-                    <div class="progress-track">
-                        <div class="progress-fill" data-pct="68"></div>
+        <div>
+            <h2>Fundraising on Obumu is easy, powerful, and trusted.</h2>
+            <ol class="number-list">
+                <li>
+                    <span>1</span>
+                    <div>
+                        <h3>Use our tools to create your collection</h3>
+                        <p>Add your story, goal, image, and payment details in one guided flow.</p>
                     </div>
-                    <div class="progress-meta">
-                        <span class="progress-raised">UGX 6.8M raised</span>
-                        <span class="progress-pct">68% of 10M target</span>
+                </li>
+                <li>
+                    <span>2</span>
+                    <div>
+                        <h3>Reach supporters by sharing</h3>
+                        <p>Send your link through WhatsApp, SMS, social media, or email.</p>
                     </div>
-                    <div class="hero-card-actions">
-                        <a href="http://209.209.42.109:5000/Obumu/" target="_blank" class="btn btn-amber">Contribute</a>
-                        <button class="btn btn-ghost">Share</button>
+                </li>
+                <li>
+                    <span>3</span>
+                    <div>
+                        <h3>Securely receive funds</h3>
+                        <p>Track contributions and settle to Mobile Money or bank with clear records.</p>
                     </div>
-                </div>
-            </div>
-            <div class="chip chip-withdraw">
-                <div class="w-icon">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-                </div>
+                </li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+<section class="discover-section">
+    <div class="wrap">
+        <div class="section-row">
+            <h2>Discover collections inspired by what you care about</h2>
+            <a asp-action="Donate" asp-controller="Home" class="text-link">See all</a>
+        </div>
+        <div class="fundraiser-grid">
+            <article class="fundraiser-card large">
+                <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=900&q=80" alt="A patient receiving support" />
                 <div>
-                    <div class="w-label">Settlement processed</div>
-                    <div class="w-val">UGX 1,200,000</div>
+                    <h3>Help Amina access urgent treatment</h3>
+                    <p>UGX 4.9M raised</p>
+                    <span><i style="width: 78%"></i></span>
                 </div>
-            </div>
+            </article>
+            <article class="fundraiser-card">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Children learning" />
+                <h3>School supplies for P7 learners</h3>
+                <p>UGX 1.8M raised</p>
+                <span><i style="width: 55%"></i></span>
+            </article>
+            <article class="fundraiser-card">
+                <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=700&q=80" alt="Volunteers carrying food" />
+                <h3>Food relief for families after flooding</h3>
+                <p>UGX 3.2M raised</p>
+                <span><i style="width: 69%"></i></span>
+            </article>
+            <article class="fundraiser-card">
+                <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=80" alt="Community volunteers" />
+                <h3>Clean water for a village borehole</h3>
+                <p>UGX 7.4M raised</p>
+                <span><i style="width: 82%"></i></span>
+            </article>
+            <article class="fundraiser-card">
+                <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="Friends at a community event" />
+                <h3>Community hall renovation fund</h3>
+                <p>UGX 2.6M raised</p>
+                <span><i style="width: 47%"></i></span>
+            </article>
         </div>
     </div>
 </section>
 
-<!-- ── TRUST STRIP ────────────────────────────── -->
-<div class="trust-strip">
-    <div class="wrap trust-strip-inner">
-        <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Bank-grade security</div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>MTN Mobile Money</div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>Airtel Money</div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Visa &amp; Mastercard</div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>24h settlement</div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg>18,400 merchants on platform</div>
-    </div>
-</div>
-
-<!-- ── HOW IT WORKS ───────────────────────────── -->
-<section class="section--sm section-linen">
-    <div class="wrap">
-        <div class="section-header" data-reveal>
-            <span class="t-overline">Infrastructure, not intermediaries</span>
-            <h2>From integration to settlement in minutes</h2>
-        </div>
-    </div>
-    <div class="wrap steps-strip">
-        <div class="steps-strip-item" data-reveal data-delay="0">
-            <span class="step-index">CONNECT</span>
-            <div class="step-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-            </div>
-            <h3>Set up your collection</h3>
-            <p>Configure payout rails, set settlement rules, and generate payment links or embeddable checkout flows.</p>
-        </div>
-        <div class="steps-strip-item" data-reveal data-delay="80">
-            <span class="step-index">COLLECT</span>
-            <div class="step-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-            </div>
-            <h3>Accept every payment rail</h3>
-            <p>MoMo, Visa, Mastercard, or bank transfer. One integration, every channel. Contributors pay however suits them.</p>
-        </div>
-        <div class="steps-strip-item" data-reveal data-delay="160">
-            <span class="step-index">MONITOR</span>
-            <div class="step-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-            </div>
-            <h3>Track in real time</h3>
-            <p>Live dashboards, webhooks, and automated reconciliation. Know exactly what cleared, what failed, and what is moving.</p>
-        </div>
-        <div class="steps-strip-item" data-reveal data-delay="240">
-            <span class="step-index">SETTLE</span>
-            <div class="step-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-            </div>
-            <h3>Withdraw on demand</h3>
-            <p>Pull cleared funds to Mobile Money or bank whenever you choose. No lock-ups, no goal gates, no minimum balances.</p>
-        </div>
-    </div>
-    <div class="wrap" style="margin-top:40px;">
-        <a asp-action="HowItWorks" asp-controller="Home" class="btn btn-forest">Explore the platform →</a>
+<section class="gold-help">
+    <div class="wrap narrow center">
+        <p class="gf-badge dark">We help you connect</p>
+        <h2>Get what you need to help your collection succeed on Obumu.</h2>
+        <p>From medical support and school fees to church projects and business launches, Obumu gives organisers a simple way to ask, receive, and report back.</p>
     </div>
 </section>
 
-<!-- ── FEATURES ───────────────────────────────── -->
-<section class="section section-chalk">
+<section class="topics-strip">
     <div class="wrap">
-        <div class="section-header" data-reveal>
-            <span class="t-overline">Why Obumu</span>
-            <h2>The payments layer built<br/>for East Africa</h2>
-            <p>We handle the rails so you can focus on your product. One API experience across Mobile Money, card, and bank.</p>
-        </div>
-        <div class="features-grid" data-reveal>
-            <div class="feature-cell">
-                <div class="fc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
-                <h3>MoMo-native infrastructure</h3>
-                <p>MTN MoMo and Airtel Money are first-class rails — not add-ons. Direct API integrations for instant initiation and confirmation callbacks.</p>
-            </div>
-            <div class="feature-cell">
-                <div class="fc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-                <h3>Enterprise-grade security</h3>
-                <p>TLS in transit, AES-256 at rest, tokenised card handling, and SOC-aligned controls. PCI-DSS compliant processing via certified partners.</p>
-            </div>
-            <div class="feature-cell featured">
-                <div class="fc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-                <h3>Real-time reconciliation</h3>
-                <p>Every payment, refund, and settlement event visible in your dashboard. Webhooks, CSV exports, and accounting integrations for finance teams.</p>
-            </div>
-            <div class="feature-cell">
-                <div class="fc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
-                <h3>Low, transparent fees</h3>
-                <p>Flat 3% platform fee. No hidden charges, no subscriptions, no monthly minimums. Clear settlement math before you commit.</p>
-            </div>
-            <div class="feature-cell">
-                <div class="fc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg></div>
-                <h3>Multi-currency settlement</h3>
-                <p>Collect in USD, GBP, KES, or UGX. Auto-conversion at live rates. Funds settle in your preferred currency to your bank or mobile wallet.</p>
-            </div>
-            <div class="feature-cell">
-                <div class="fc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
-                <h3>Embeddable &amp; API-first</h3>
-                <p>Hosted payment pages, shareable links, or full API integration. REST endpoints, SDKs, and sandbox environments for development teams.</p>
-            </div>
+        <h2>Featured topics</h2>
+        <div class="topic-cards">
+            <article>
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="Students studying" />
+                <h3>Education collections</h3>
+                <a asp-action="StartCollection" asp-controller="Home">Donate now</a>
+            </article>
+            <article>
+                <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=80" alt="Healthcare worker" />
+                <h3>Medical support</h3>
+                <a asp-action="StartCollection" asp-controller="Home">Donate today</a>
+            </article>
+            <article>
+                <img src="https://images.unsplash.com/photo-1541976844346-f18aeac57b06?auto=format&fit=crop&w=700&q=80" alt="People working together" />
+                <h3>Community projects</h3>
+                <a asp-action="StartCollection" asp-controller="Home">Read more</a>
+            </article>
         </div>
     </div>
 </section>
 
-<!-- ── TESTIMONIALS ───────────────────────────── -->
-<section class="section section-forest">
-    <div class="wrap">
-        <div class="section-header section-header--light" data-reveal>
-            <span class="t-overline">Trusted by operators</span>
-            <h2>What businesses and<br/>creators say</h2>
-            <p>From event promoters to DTC brands, from NGOs to solo operators — Obumu is the payment layer behind East Africa's fastest-growing collections.</p>
+<section class="trust-leader">
+    <div class="wrap trust-grid">
+        <div>
+            <p class="gf-badge">We have got you covered</p>
+            <h2>Obumu is a trusted local leader in online collections.</h2>
+            <p>With simple pricing, Mobile Money-first payments, and clear collection records, you can raise money or support a cause with more confidence.</p>
         </div>
-        <div class="testimonials-grid">
-            <div class="tcard" data-reveal data-delay="0">
-                <div class="tcard-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-                <p class="tcard-quote">"We switched from CashApp and manual MoMo collections to Obumu and cut reconciliation work by 80%. The API is clean and settlement timings are reliable."</p>
-                <div class="tcard-author">
-                    <div class="tcard-avatar">JK</div>
-                    <div>
-                        <div class="tcard-name">James Kato</div>
-                        <div class="tcard-role">CTO &nbsp;·&nbsp; NAIROBI PAY</div>
-                    </div>
-                </div>
-            </div>
-            <div class="tcard" data-reveal data-delay="100">
-                <div class="tcard-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-                <p class="tcard-quote">"Our ticket sales went up 45% the month we adopted Obumu. Contributors no longer worry about SMS payment delays — everything confirms instantly."</p>
-                <div class="tcard-author">
-                    <div class="tcard-avatar">SM</div>
-                    <div>
-                        <div class="tcard-name">Sarah Mbeki</div>
-                        <div class="tcard-role">EVENT DIRECTOR &nbsp;·&nbsp; DAR ES SALAAM</div>
-                    </div>
-                </div>
-            </div>
-            <div class="tcard" data-reveal data-delay="200">
-                <div class="tcard-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-                <p class="tcard-quote">"The dashboard finally gave us the audit trail every board member was asking for. We now approve large collections in half the time with full traceability."</p>
-                <div class="tcard-author">
-                    <div class="tcard-avatar">PO</div>
-                    <div>
-                        <div class="tcard-name">Patrick Okello</div>
-                        <div class="tcard-role">FINANCE DIRECTOR &nbsp;·&nbsp; KAMPALA</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ── CTA ────────────────────────────────────── -->
-<section class="cta-band">
-    <div class="wrap">
-        <h2>Accept payments anywhere in East Africa.</h2>
-        <p>One integration to MTN MoMo, Airtel Money, Visa, Mastercard, and bank transfer. Clear pricing, instant confirmations, settlement in 24 hours.</p>
-        <div class="btn-actions">
-            <a asp-action="StartCollection" asp-controller="Home" class="btn btn-forest btn-lg">Start collecting</a>
-            <a asp-action="HowItWorks" asp-controller="Home" class="btn btn-ghost btn-lg">See the integration →</a>
-        </div>
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80" alt="Two people carrying supplies" />
     </div>
 </section>

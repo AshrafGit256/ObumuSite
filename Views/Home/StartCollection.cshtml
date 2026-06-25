@@ -1,170 +1,65 @@
 @{
-    ViewData["Title"] = "Start Collecting";
+    ViewData["Title"] = "Fundraise";
     ViewData["ActivePage"] = "StartCollection";
+    var categories = new[]
+    {
+        new { Name = "Medical", Icon = "medical" },
+        new { Name = "Memorial", Icon = "memorial" },
+        new { Name = "Emergency", Icon = "emergency" },
+        new { Name = "Charity", Icon = "charity" },
+        new { Name = "Education", Icon = "education" },
+        new { Name = "Sports", Icon = "sports" },
+        new { Name = "Community", Icon = "community" },
+        new { Name = "Business", Icon = "business" },
+        new { Name = "Environmental", Icon = "environmental" }
+    };
 }
 
-<section class="page-hero">
-    <div class="wrap">
-        <span class="t-overline">Launch your collection flow</span>
-        <h1>Start collecting today</h1>
-        <p>Whatever your model — ticket sales, membership fees, product pre-orders, donations, or event contributions — Obumu gives you the rails to accept, track, and settle.</p>
+<section class="category-hero">
+    <div class="wrap narrow center">
+        <h1>Fundraising categories on Obumu</h1>
+        <p>Explore some of the ways people are collecting support. Looking for guidance? Start with a simple page and share it with people who already care.</p>
     </div>
 </section>
 
-<!-- ── CATEGORIES ────────────────────────────── -->
-<section class="section section-chalk">
+<section class="category-section">
     <div class="wrap">
-        <div class="section-header" data-reveal>
-            <span class="t-overline">Use cases</span>
-            <h2>Built for every collection type</h2>
-            <p>Obumu is built to support businesses, creators, and organisations across a wide range of fundraising and collection scenarios.</p>
+        <div class="category-grid">
+            @foreach (var category in categories)
+            {
+                <a href="http://209.209.42.109:5000/Obumu/" target="_blank" rel="noopener" class="category-tile">
+                    <span class="line-icon @category.Icon" aria-hidden="true"></span>
+                    <strong>@category.Name</strong>
+                    <em>-></em>
+                </a>
+            }
         </div>
-        <div class="categories-grid" data-reveal>
-            <div class="cat-card">
-                <div class="cat-em">🎫</div>
-                <h3>Events &amp; Ticketing</h3>
-                <p>Concerts, conferences, workshops, and community gatherings. Sell tickets and manage entry through a single payments flow.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🛍️</div>
-                <h3>Products &amp; Pre-sales</h3>
-                <p>Pre-orders, flash sales, and limited drops. Collect ahead of delivery and track every contributor in your dashboard.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🤝</div>
-                <h3>Memberships</h3>
-                <p>One-time or recurring contributions from members, subscribers, or patrons. Set amounts, tiers, and custom pricing.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🏥</div>
-                <h3>Medical &amp; Emergency</h3>
-                <p>Hospital bills, surgery costs, medication, and urgent health-related expenses for individuals, families, or communities.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🎓</div>
-                <h3>Education &amp; School Fees</h3>
-                <p>Scholarships, tuition, school supplies, and learning programmes. Parents and donors can pay from anywhere.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🏘️</div>
-                <h3>Community Projects</h3>
-                <p>Boreholes, roads, community centres, and shared infrastructure. Every contributor sees exactly where their money is going.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">💼</div>
-                <h3>Business &amp; Startup Capital</h3>
-                <p>Launch capital, equipment, inventory, and growth funds. Accept contributions from customers, investors, and the community.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🎉</div>
-                <h3>Celebrations &amp; Milestones</h3>
-                <p>Weddings, birthdays, introductions, and community events. Let guests contribute directly instead of handling cash.</p>
-            </div>
-            <div class="cat-card">
-                <div class="cat-em">🌱</div>
-                <h3>Causes &amp; Nonprofits</h3>
-                <p>Disaster relief, advocacy campaigns, environmental work, and social impact programmes. Run transparent collections with full audit trails.</p>
-            </div>
+        <div class="center">
+            <a href="http://209.209.42.109:5000/Obumu/" target="_blank" rel="noopener" class="btn btn-outline-wide">More categories +</a>
         </div>
     </div>
 </section>
 
-<!-- ── PROCESS ────────────────────────────────── -->
-<section class="section section-linen">
-    <div class="wrap">
-        <div class="section-header" data-reveal>
-            <span class="t-overline">How to set up</span>
-            <h2>From idea to live in 5 minutes</h2>
+<section class="start-guide">
+    <div class="wrap guide-grid">
+        <div>
+            <p class="gf-badge">Start with confidence</p>
+            <h2>Your first collection can be live in minutes.</h2>
+            <p>Obumu keeps the setup focused so supporters quickly understand who is collecting, why it matters, and how their contribution will be used.</p>
+            <a href="http://209.209.42.109:5000/Obumu/" target="_blank" rel="noopener" class="btn btn-pill">Start a collection</a>
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;" data-reveal>
-            <div class="process-line">
-                <div class="proc-row">
-                    <div class="proc-dot">01</div>
-                    <div class="proc-body">
-                        <h4>Sign up and verify</h4>
-                        <p>Register with your business or personal details. KYC takes under a minute and is required only the first time.</p>
-                    </div>
-                </div>
-                <div class="proc-row">
-                    <div class="proc-dot">02</div>
-                    <div class="proc-body">
-                        <h4>Configure your collection</h4>
-                        <p>Set a title, goal or fixed amount, category, and payout details. Upload an image for trust and social sharing.</p>
-                    </div>
-                </div>
-                <div class="proc-row">
-                    <div class="proc-dot">03</div>
-                    <div class="proc-body">
-                        <h4>Choose your payment rails</h4>
-                        <p>Enable MTN MoMo, Airtel Money, Visa, Mastercard, and bank. The more methods you offer, the faster you collect.</p>
-                    </div>
-                </div>
-                <div class="proc-row">
-                    <div class="proc-dot">04</div>
-                    <div class="proc-body">
-                        <h4>Preview and publish</h4>
-                        <p>See exactly what your contributors will see. Hit publish and your collection goes live instantly — no queue, no review wait.</p>
-                    </div>
-                </div>
-                <div class="proc-row">
-                    <div class="proc-dot">05</div>
-                    <div class="proc-body">
-                        <h4>Share and track</h4>
-                        <p>Send your link, embed the form, or post your collection to WhatsApp, Facebook, or X. Watch contributions arrive in real time.</p>
-                    </div>
-                </div>
-            </div>
-            <div style="position:sticky;top:100px;">
-                <div style="background:var(--forest);border-radius:var(--r-xl);padding:40px;color:var(--white);">
-                    <div style="font-family:var(--ff-mono);font-size:.68rem;letter-spacing:.1em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:12px;">Ready to start?</div>
-                    <div style="font-family:var(--ff-display);font-weight:800;font-size:1.6rem;line-height:1.2;margin-bottom:12px;">Your first collection<br/>is minutes away.</div>
-                    <p style="color:rgba(255,255,255,.6);font-size:.9rem;line-height:1.7;margin-bottom:28px;">Thousands of operators already use Obumu to collect and settle. No goal minimum, no code required, transparent fees.</p>
-                    <a href="http://209.209.42.109:5000/Obumu/" target="_blank" class="btn btn-amber" style="width:100%;justify-content:center;">
-                        Open Obumu and start →
-                    </a>
-                    <div style="font-family:var(--ff-mono);font-size:.72rem;color:rgba(255,255,255,.3);text-align:center;margin-top:16px;">3% flat fee &nbsp;·&nbsp; 24h settlement &nbsp;·&nbsp; Keep everything you raise</div>
-                </div>
-            </div>
-        </div>
+        <ol class="number-list compact">
+            <li><span>1</span><div><h3>Tell the story clearly</h3><p>Use a specific title, real image, and short explanation.</p></div></li>
+            <li><span>2</span><div><h3>Choose payment methods</h3><p>Let supporters pay through Mobile Money, cards, or bank transfer.</p></div></li>
+            <li><span>3</span><div><h3>Share and update</h3><p>Post your link, thank supporters, and show progress.</p></div></li>
+        </ol>
     </div>
 </section>
 
-<!-- ── TIPS ───────────────────────────────────── -->
-<section class="section section-chalk">
-    <div class="wrap">
-        <div class="section-header" data-reveal>
-            <span class="t-overline">Collections that convert</span>
-            <h2>Tips from our top operators</h2>
-            <p>Based on thousands of Obumo collections, here is what the most successful organisers consistently do to raise faster.</p>
-        </div>
-        <div class="tips-grid" data-reveal>
-            <div class="tip-card">
-                <h4>📸 Use a real, personal image</h4>
-                <p>Collections with a clear photo of the person, place, or project raise up to 3× more. A face and a story build trust faster than any paragraph.</p>
-            </div>
-            <div class="tip-card">
-                <h4>✍️ Be specific about what you need</h4>
-                <p>Tell people exactly what happened, what you need, and how the money will be used. "UGX 800,000 for a hospital deposit by Friday" outperforms vague appeals every time.</p>
-            </div>
-            <div class="tip-card">
-                <h4>📢 Share in the first 48 hours</h4>
-                <p>Before posting publicly, send your link directly to at least 20 people via WhatsApp or SMS. Early momentum signals credibility to everyone else.</p>
-            </div>
-            <div class="tip-card">
-                <h4>📬 Post regular updates</h4>
-                <p>Collections that share progress updates get 3× more repeat contributors. Thank your donors, show how funds are used, and keep the momentum alive.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="cta-band">
-    <div class="wrap">
-        <h2>Your next collection is ready to launch.</h2>
-        <p>Start now — clear fees, instant settlement, and full control over every shilling raised.</p>
-        <div class="btn-actions">
-            <a href="http://209.209.42.109:5000/Obumu/" target="_blank" class="btn btn-forest btn-lg">Open Obumu and start →</a>
-            <a asp-action="Fees" asp-controller="Home" class="btn btn-ghost btn-lg">See our fees</a>
-        </div>
+<section class="gold-help smaller">
+    <div class="wrap narrow center">
+        <p class="gf-badge dark">Useful for every cause</p>
+        <h2>Medical bills, school fees, church projects, emergencies, business launches, and more.</h2>
+        <p>Use Obumu when you need a collection page that is simple to understand and easy to pay into.</p>
     </div>
 </section>
