@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ObumuWebsite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a44b1ffb4a308559fe6de2f51b60dbc7e0d1d631")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ccafd1599a9a8f5f0f71c42164810bd3ca45b51b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ObumuWebsite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ObumuWebsite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
